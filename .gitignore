@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+data_cache/
+reproduction_outputs/
+validation_outputs/*
+!validation_outputs/track2_banded_dp_sweep.csv
+figs.py
